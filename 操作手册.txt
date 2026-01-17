@@ -1,0 +1,21 @@
+4. 启动 GatewayWorker 服务
+在项目根目录下，分别启动 GatewayWorker 的三个服务。
+
+启动 start_register.php：
+bash
+复制代码
+php gateway/start_register.php start -d
+
+
+启动 start_gateway.php：
+bash
+复制代码
+php gateway/start_gateway.php start -d
+
+
+启动 start_businessworker.php：
+bash
+复制代码
+php gateway/start_businessworker.php start -d
+如果一切正常，您应该能够看到 Workerman 启动的日志。
+
